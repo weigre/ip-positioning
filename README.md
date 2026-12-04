@@ -33,7 +33,7 @@ A skill that turns vague content anxiety into a concrete IP narrative system: po
 ## 安装
 
 ```bash
-git clone https://github.com/<your-name>/ip-positioning.git ~/ip-positioning
+git clone https://github.com/weigre/ip-positioning.git ~/ip-positioning
 ln -s ~/ip-positioning ~/.workbuddy/skills/ip-positioning    # WorkBuddy
 ln -s ~/ip-positioning ~/.claude/skills/ip-positioning       # Claude Code（可选）
 ```
